@@ -2,10 +2,14 @@
 This is a wiki containing documentation for KU Polls
 
 ## Documents
-[[Vision Statement]]
-[[Requirements]]
-[[Development Plan]]
+
+* [[Vision Statement]]
+
+* [[Requirements]]
+
+* [[Development Plan]]
 
 ## Iteration Plans
-[[Iteration 1 Plan]]
+
+* [[Iteration 1 Plan]]
 
