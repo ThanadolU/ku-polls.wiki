@@ -22,12 +22,3 @@ Create a working web app with Django that displays poll questions and allows use
 6. The application has some CSS styling and the text is easy to read.
 7. Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
 8. All code committed to GitHub on iteration1 branch and merged into master.
-
-# Retrospective
-## What went right?
-
-## What went wrong?
-
-## What has been learned?
-
-## How to improve in the next iteration?
