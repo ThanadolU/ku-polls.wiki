@@ -24,7 +24,7 @@ Create a working web app with Django that displays poll questions and allows use
 8. All code committed to GitHub on iteration1 branch and merged into master.
 
 # Retrospective
-##What went right?
-##What went wrong?
-##What has been learned?
-##How to improve in the next iteration?
+## What went right?
+## What went wrong?
+## What has been learned?
+## How to improve in the next iteration?
