@@ -15,4 +15,4 @@ This is a wiki containing documentation for KU Polls
 
 * [[Iteration 2 Plan]]
 
-* [[Iteration 3 Plan]]
+* [[Iteration 3 Plan]] and [[Domain Model]]
